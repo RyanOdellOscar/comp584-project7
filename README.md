@@ -1,0 +1,10 @@
+https://github.com/RyanOdellOscar/comp584-project7/blob/main/day1.js
+https://github.com/RyanOdellOscar/comp584-project7/blob/main/day2.js
+https://github.com/RyanOdellOscar/comp584-project7/blob/main/day3.js
+https://github.com/RyanOdellOscar/comp584-project7/blob/main/day4.js
+https://github.com/RyanOdellOscar/comp584-project7/blob/main/day5.js
+https://github.com/RyanOdellOscar/comp584-project7/blob/main/day6.js
+https://github.com/RyanOdellOscar/comp584-project7/blob/main/day7.js
+https://github.com/RyanOdellOscar/comp584-project7/blob/main/day8.js
+https://github.com/RyanOdellOscar/comp584-project7/blob/main/day9.js
+https://github.com/RyanOdellOscar/comp584-project7/blob/main/day10.js
